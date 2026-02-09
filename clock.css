@@ -1,0 +1,24 @@
+.clock-container {
+  height: 98vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.time {
+  font-size: 4rem;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px 40px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
